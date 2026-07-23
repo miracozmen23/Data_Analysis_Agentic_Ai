@@ -1,0 +1,21 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+lenv/
+
+# Generated outputs
+plots/
+reports/
+
+# Local environment files
+.env
+.venv
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
