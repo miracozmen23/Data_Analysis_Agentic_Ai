@@ -96,6 +96,3 @@ Uygulama açıldıktan sonra:
 - İçerik kalitesi ve erişilebilirlik, kaynak sitelere göre değişebilir.
 - Özetleme işlemi CPU'da çalışabilecek hafif bir Hugging Face modeliyle tasarlanmıştır.
 
-## Lisans
-
-Bu projeye uygun bir lisans dosyası eklenmedi. GitHub'a yüklemeden önce ihtiyacınıza göre bir lisans belirleyebilirsiniz.
