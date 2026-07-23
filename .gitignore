@@ -7,10 +7,6 @@ __pycache__/
 # Virtual environment
 lenv/
 
-# Generated outputs
-plots/
-reports/
-
 # Local environment files
 .env
 .venv

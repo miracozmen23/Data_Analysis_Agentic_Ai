@@ -43,23 +43,23 @@ Uygulama çalıştırıldığında oluşan örnek çıktılar aşağıdadır:
 
 ### Uygulama Arayüzü
 
-![Uygulama arayüzü](2.41.PNG)
+![Uygulama arayüzü](assets/screenshots/2.41.PNG)
 
 ### Veri Analizi Grafikleri
 
-![Histogramlar](2.0.PNG)
+![Histogramlar](assets/screenshots/2.0.PNG)
 
 ### PDF Rapor Örneği
 
-![PDF rapor örneği](2.1.PNG)
+![PDF rapor örneği](assets/screenshots/2.1.PNG)
 
 ### Histogram Görünümü
 
-![Histogram görünümü](2.2.PNG)
+![Histogram görünümü](assets/screenshots/2.2.PNG)
 
 ### Web Araştırması Sonuçları
 
-![Web araştırması sonuçları](2.3.PNG)
+![Web araştırması sonuçları](assets/screenshots/2.3.PNG)
 
 ## Kurulum
 
